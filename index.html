@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filter Table - Pakistani Cities</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h2>Pakistani Cities</h2>
+
+  <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Search city..." 
+    onkeyup="filterTable()"
+  />
+
+  <table id="cityTable">
+    <thead>
+      <tr>
+        <th>City Name</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Karachi</td></tr>
+      <tr><td>Lahore</td></tr>
+      <tr><td>Islamabad</td></tr>
+      <tr><td>Quetta</td></tr>
+      <tr><td>Peshawar</td></tr>
+    </tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>
